@@ -1,6 +1,6 @@
 # Flood-Filling Networks
 
-docフォルダに日本語で色々と書いています。ルートフォルダにある main_*.py が浦久保が色々と作ったラウンチャ。その為の設定がconfigsファルダに書いてあります。Tensoflow2.18/Python3.12.3 でAsynchronous SGD を動かす（main_distributed_train.py を動かす）為に request_id_audit フォルダの修正ファイルが必要でした。
+FFN training, inference をなるべく簡単に行えるようにする為のラウンチャ、およびSGDによる並列トレーニングのためのプログラムを付加しました。docフォルダに日本語で色々と書いています。ルートフォルダにある main_*.py が浦久保が作ったラウンチャ。その為の設定がconfigsファルダに書いてあります。Tensoflow2.18/Python3.12.3 でAsynchronous SGD を動かす（main_distributed_train.py を動かす）為に request_id_audit フォルダ内の各種修正ファイルが必要でした。
 
 
 Flood-Filling Networks (FFNs) are a class of neural networks designed for

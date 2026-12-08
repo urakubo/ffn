@@ -62,7 +62,6 @@ class FFNInference():
 				print('Inference files were removed.')
 			else:
 				print('FFN inference was canceled.')
-				#m.LockFolder(parent.u_info,  params['FFNs Folder'])
 				return
 
 		##

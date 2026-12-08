@@ -1,5 +1,8 @@
 # Flood-Filling Networks
 
+docフォルダに日本語で色々と書いています。ルートフォルダにある main_*.py が浦久保が色々と作ったラウンチャ。その為の設定がconfigsファルダに書いてあります。Tensoflow2.18/Python3.12.3 でAsynchronous SGD を動かす（main_distributed_train.py を動かす）為に request_id_audit フォルダの修正ファイルが必要でした。
+
+
 Flood-Filling Networks (FFNs) are a class of neural networks designed for
 instance segmentation of complex and large shapes, particularly in volume
 EM datasets of brain tissue.
